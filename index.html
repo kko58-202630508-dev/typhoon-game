@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>태풍 진로 예측 시뮬레이션</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌪 태풍 진로 예측 시뮬레이션</h1>
+
+<div class="controls">
+
+<div class="control">
+
+<label>🌡 해수면 온도
+<span id="sstValue">28</span>℃</label>
+
+<input
+type="range"
+id="sst"
+min="24"
+max="31"
+value="28">
+
+</div>
+
+<div class="control">
+
+<label>🟦 북태평양 고기압
+<span id="highValue">5</span></label>
+
+<input
+type="range"
+id="high"
+min="1"
+max="10"
+value="5">
+
+</div>
+
+<div class="control">
+
+<label>💨 편서풍
+<span id="windValue">5</span></label>
+
+<input
+type="range"
+id="wind"
+min="1"
+max="10"
+value="5">
+
+</div>
+
+</div>
+
+<div class="map">
+
+<div id="typhoon">
+🌀
+</div>
+
+</div>
+
+<div class="guess">
+
+<h2>예상 방향 선택</h2>
+
+<button onclick="guess('north')">⬆ 북쪽</button>
+
+<button onclick="guess('northeast')">↗ 북동쪽</button>
+
+<button onclick="guess('east')">➡ 동쪽</button>
+
+</div>
+
+<div class="result">
+
+<button id="start">
+예측하기
+</button>
+
+<h2 id="answer"></h2>
+
+<p id="explain"></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
